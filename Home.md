@@ -1,4 +1,11 @@
 ![](https://github.com/stainglass/kiosk-android/blob/master/icon.png)
 
 
-Welcome to the StainGlass, a open source queuing system. 
+## What is Stainglass?
+
+StainGlass, a open source queuing solution that is available for free for anyone. 
+
+## What is Stainglass for?
+
+## What Problem Does Stainglass Solve?
+
